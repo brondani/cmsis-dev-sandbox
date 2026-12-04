@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "file": "README.md",
+      "command": "workbench.view.extension.cmsisDev",
+      "expected": "Transcribe Audio",
+      "narration": "Under Utilities, Transcribe Audio opens the workspace recording picker. The Action processes the recording in short chunks, then saves a diarized transcript and an executive summary in Runs.",
+      "clicks": [
+        "Development",
+        "Investigation",
+        "Operations",
+        "Collaboration",
+        "Runs"
+      ]
+    }
+  ]
+}

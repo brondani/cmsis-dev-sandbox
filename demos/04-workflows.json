@@ -4,8 +4,11 @@
     {
       "file": "README.md",
       "command": "cmsisDev.workflows.focus",
-      "expected": "sandbox-summary.yml",
-      "narration": "The Workflows view shows installed definitions and the workspace override. Open the sandbox summary definition to see its text input, prompt template, and follow up for opening reasoning."
+      "expected": "What changed?",
+      "narration": "The Workflows view shows installed definitions and the workspace override. Open the sandbox summary definition to see its text input, prompt template, and follow up for opening reasoning.",
+      "clicks": [
+        "sandbox-summary.yml"
+      ]
     }
   ]
 }

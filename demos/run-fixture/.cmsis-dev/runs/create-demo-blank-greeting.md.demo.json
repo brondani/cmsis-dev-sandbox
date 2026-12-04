@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "revision": {
+    "kind": "pr",
+    "base": "3e618feaefdfeece2fee3f3e136521e0529e33e7",
+    "head": "230dd851c5af317d8e147e99f562901a10d70a16",
+    "files": [
+      "fixture/tests/smoke.py"
+    ]
+  },
+  "scenes": [
+    {
+      "kind": "source_walkthrough",
+      "narration": "This sandbox pull request adds one smoke test for a blank name. The new assertion expects the default greeting, Hello, developer. The greeting implementation is still unchanged, so this draft gives the C I investigation a reproducible failure.",
+      "expected": "The viewer should see a new assertion: `assert greeting(\"\") == \"Hello, developer!\"` in the test file.",
+      "evidence": {
+        "path": "fixture/tests/smoke.py",
+        "symbol": ""
+      },
+      "action": {
+        "type": "find_text",
+        "path": "fixture/tests/smoke.py",
+        "text": "assert greeting(\"\") == \"Hello, developer!\""
+      }
+    }
+  ]
+}

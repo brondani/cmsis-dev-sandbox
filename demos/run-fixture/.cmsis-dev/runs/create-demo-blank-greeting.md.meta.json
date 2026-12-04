@@ -1,0 +1,8 @@
+{
+  "workflowId": "create-demo",
+  "workflowTitle": "Create Demo",
+  "followUps": [
+    "renderDemoVideo"
+  ],
+  "demoRepositoryRoot": "."
+}

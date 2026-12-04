@@ -155,3 +155,8 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Local CMSIS-Dev artifacts and Python bytecode
+**/.cmsis-dev/runs/
+**/.cmsis-dev/chat-diagnostics/
+__pycache__/
