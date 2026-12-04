@@ -1,0 +1,15 @@
+id: sandbox-summary
+title: Summarize Sandbox Change
+description: Turn a local change into a short handoff note.
+type: prompt
+inputs:
+  - id: change
+    label: What changed?
+    type: text
+    required: true
+followUps:
+  - openReasoning
+promptTemplate: |
+  Write a three-bullet handoff from the following change description.
+  Cover behavior, validation evidence, and remaining work.
+  Change description: {{change}}

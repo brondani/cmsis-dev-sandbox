@@ -1,0 +1,16 @@
+name: Sandbox smoke check
+on:
+  push:
+    branches: ['demos/**']
+  pull_request:
+    paths: ['fixture/**', '.github/workflows/sandbox-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+      - name: Check the greeting contract
+        working-directory: fixture
+        run: PYTHONPATH=. python3 tests/smoke.py
