@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "file": ".cmsis-dev/runs/explain-ci-failure-47381934023.md",
+      "command": "cmsisDev.runs.focus",
+      "expected": "Runs",
+      "narration": "This saved report comes from Explain C I Failure. It identifies the failing smoke job and pinpoints the exact assertion for an empty name."
+    },
+    {
+      "file": ".cmsis-dev/runs/review-pr-4.md",
+      "command": "workbench.view.explorer",
+      "expected": "Explorer",
+      "narration": "Review P R independently links that assertion to the code that interpolates the empty string. The finding identifies the path and line number for review."
+    },
+    {
+      "file": ".cmsis-dev/runs/explain-issue-3.md",
+      "command": "cmsisDev.runs.focus",
+      "expected": "Runs",
+      "narration": "Explain Issue translates the sandbox request into acceptance criteria. Named greetings must keep working, and an empty name needs the default greeting."
+    },
+    {
+      "file": ".cmsis-dev/runs/plan-next-steps-3.md",
+      "command": "workbench.view.explorer",
+      "expected": "Explorer",
+      "narration": "Plan Next Steps uses the earlier explanation to prepare an implementation and validation plan. Open the saved plan and choose Execute when you are ready to hand it to Chat or Codex."
+    }
+  ]
+}

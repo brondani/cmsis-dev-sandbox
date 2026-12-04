@@ -5,6 +5,7 @@ from shutil import copyfile
 IMAGE = "localhost/cmsis-dev-demo-recorder:2"
 NAVIGATION = (
     "workbench.view.extension.cmsisDev",
+    "workbench.view.explorer",
     "cmsisDev.workflows.focus",
     "cmsisDev.runs.focus",
     "cmsisDev.chatDiagnostics.focus",

@@ -1,0 +1,13 @@
+{
+  "workflowId": "explain-ci-failure",
+  "workflowTitle": "Explain CI Failure",
+  "outputFile": "explain-ci-failure-47381934023.md",
+  "followUps": [
+    "openWorkflowRun"
+  ],
+  "workflowRunContext": {
+    "run": {
+      "htmlUrl": "https://github.com/brondani/cmsis-dev-sandbox/actions/runs/47381934023"
+    }
+  }
+}

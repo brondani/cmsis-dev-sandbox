@@ -1,0 +1,16 @@
+{
+  "workflowId": "explain-issue",
+  "workflowTitle": "Explain Issue",
+  "outputFile": "explain-issue-3.md",
+  "followUps": [
+    "openIssue"
+  ],
+  "issueContext": {
+    "owner": "brondani",
+    "repo": "cmsis-dev-sandbox",
+    "issue": {
+      "number": 3,
+      "htmlUrl": "https://github.com/brondani/cmsis-dev-sandbox/issues/3"
+    }
+  }
+}

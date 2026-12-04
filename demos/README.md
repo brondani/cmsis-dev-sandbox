@@ -9,8 +9,9 @@ Start with **01 Overview**. The sandbox branch contains a tiny Python fixture an
 | 03 Investigation and maintenance | Explain Issue, Explain CI Failure and Auto Rebase |
 | 04 Workflow authoring | Installed defaults and the sandbox-only YAML Action |
 | 05 Demo creation | A Git comparison, an editable storyboard, and the separate render follow-up |
-| 06 Saved-run follow-ups and Chat | Plan Next Steps, Execute, reasoning, GitHub actions, Chat diagnostics and the native Actions tool |
-| 07 Transcription | Recording selection, diarized report and summary |
+| 06 Saved demo run | The real storyboard and its Render Demo Video follow-up |
+| 07 Transcription | Where to launch the transcription workflow |
+| 08 Investigate a sandbox failure | Real Explain CI Failure, Review PR, Explain Issue, and Plan Next Steps outputs |
 
 For the GitHub-backed episodes, use the open sandbox issues and draft PRs. The sandbox smoke check provides a small reproducible CI target. Keep recordings in the local demo artifact directory.
 

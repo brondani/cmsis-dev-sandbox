@@ -1,0 +1,14 @@
+{
+  "workflowId": "review-pr",
+  "workflowTitle": "Review PR",
+  "outputFile": "review-pr-4.md",
+  "followUps": [
+    "openPr"
+  ],
+  "prContext": {
+    "pr": {
+      "number": 4,
+      "htmlUrl": "https://github.com/brondani/cmsis-dev-sandbox/pull/4"
+    }
+  }
+}
