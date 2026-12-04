@@ -4,7 +4,7 @@
     {
       "file": ".cmsis-dev/runs/create-demo-blank-greeting.md",
       "command": "cmsisDev.runs.focus",
-      "expected": "create-demo-blank-greeting.md",
+      "expected": "Runs",
       "narration": "The Runs view keeps generated outputs alongside their context and follow up actions. This run contains a real storyboard from the sandbox pull request. Review the saved JSON, then use Render Demo Video when it is ready."
     }
   ]
