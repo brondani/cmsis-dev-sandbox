@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "file": "README.md",
+      "command": "workbench.view.extension.cmsisDev",
+      "expected": "Explain CI Failure",
+      "narration": "Explain Issue brings the conversation and local source together. Explain C I Failure uses the failing job and step logs. Auto Rebase updates the active branch against the remote default and restores the saved local work."
+    }
+  ]
+}
