@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "file": "README.md",
+      "command": "workbench.view.extension.cmsisDev",
+      "expected": "Development",
+      "narration": "Open the CMSIS Dev sidebar. Choose an Action based on the task: development, investigation, operations, collaboration, or utilities. Runs keep the outputs and their follow up actions. Workflows shows the definitions, including workspace customizations."
+    }
+  ]
+}

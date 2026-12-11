@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "file": "README.md",
+      "command": "workbench.view.extension.cmsisDev",
+      "expected": "Create Demo",
+      "narration": "Create Demo takes a Git commit or compares two refs. Codex drafts a storyboard from the selected change. In Runs, review and save the storyboard, then choose Render Demo Video to produce the narrated walkthrough."
+    }
+  ]
+}

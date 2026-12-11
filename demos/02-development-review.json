@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "file": "README.md",
+      "command": "workbench.view.extension.cmsisDev",
+      "expected": "Start Work",
+      "narration": "Start Work connects a sandbox issue to a local branch. Review Changes checks the staged snapshot. Commit Changes asks you to review files and the message before committing. Create P R prepares a draft. Review P R and Review Commit inspect published or committed changes."
+    }
+  ]
+}
