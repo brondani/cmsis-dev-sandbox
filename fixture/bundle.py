@@ -6,10 +6,10 @@ from zipfile import ZipFile
 
 
 def export_bundle(capture_dir: Path, destination: Path) -> None:
-    files = {path.name: path for path in sorted(capture_dir.rglob("*.log"))}
     with ZipFile(destination, "w") as archive:
-        for name, path in files.items():
-            archive.write(path, name)
+        for path in sorted(capture_dir.rglob("*.log")):
+            member_name = path.relative_to(capture_dir).as_posix()
+            archive.write(path, member_name)
 
 
 def main() -> None:
