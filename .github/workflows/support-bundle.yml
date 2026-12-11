@@ -1,0 +1,16 @@
+name: Support bundle check
+on:
+  push:
+    branches: ['demos/support-bundle-*']
+  pull_request:
+    paths: ['fixture/**', '.github/workflows/support-bundle.yml']
+permissions:
+  contents: read
+jobs:
+  support-bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+      - name: Check that both boards survive export
+        working-directory: fixture
+        run: python3 -m unittest -v test_bundle
