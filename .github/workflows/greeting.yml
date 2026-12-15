@@ -1,0 +1,15 @@
+name: Greeting checks
+on:
+  push:
+    branches: [issue/11-demo-add-a-greeting-helper]
+permissions:
+  contents: read
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check greeting examples
+        run: python3 -m unittest -v
