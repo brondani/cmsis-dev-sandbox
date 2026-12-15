@@ -9,3 +9,6 @@ class GreetingTests(unittest.TestCase):
 
     def test_empty(self):
         self.assertEqual(greet(""), "Hello, world!")
+
+    def test_whitespace(self):
+        self.assertEqual(greet("   "), "Hello, world!")
